@@ -1,9 +1,11 @@
 ## TIL
 
+<details>
 #### rec
+<detail>
 
-<h1>Daily Scrum</h1>
- <ul>
+
+<ul>
   <details>
    <summary>1주차</summary>
    <ul>
