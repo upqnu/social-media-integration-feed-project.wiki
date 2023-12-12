@@ -1,5 +1,5 @@
 ## TIL
 
 <ul>
-    <li><a href="빌더 패턴, 잘 알고 쓰자!">빌더 패턴, 잘 알고 쓰자!</a></li>
+    <li><a href="JPA dirty checking 그리고 @Transactional">JPA dirty checking 그리고 @Transactional</a></li>
 </ul>
